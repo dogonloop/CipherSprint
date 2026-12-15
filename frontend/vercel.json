@@ -76,6 +76,17 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ciphersprint.vercel.app"
+        }
+      ],
+      "destination": "https://ciphersprint.ghostofweb.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
