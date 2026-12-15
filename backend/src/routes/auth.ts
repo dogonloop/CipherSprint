@@ -247,6 +247,9 @@ router.post(
   mailLimit,
   validateBody(forgotPasswordSchema),
   asyncHandler(async (req: Request, res: Response) => {
+    if (process.env.NODE_ENV === "production" && !mailConfigured()) {
+      return res.status(503).json({ error: "Password reset email is currently unavailable." });
+    }
     const user = await User.findOne({ email: req.body.email });
     if (user) {
       const token = jwt.sign({ sub: String(user._id), purpose: RESET_PURPOSE }, resetSecret(user), { expiresIn: "30m" });

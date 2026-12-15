@@ -129,7 +129,7 @@ node scripts/build-brand-assets.mjs
 ```
 
 ## 🌎 Live Website
-[Visit CipherSprint](https://ciphersprint.vercel.app/)
+[Visit CipherSprint](https://ciphersprint.ghostofweb.com/)
 
 ---
 
