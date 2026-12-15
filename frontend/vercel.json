@@ -13,7 +13,12 @@
   "headers": [
     {
       "source": "/:section(user|settings|forgot|reset|admin|groups|replay|race|u)/:path*",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     },
     {
       "source": "/assets/(.*)",
@@ -67,6 +72,19 @@
           "value": "DENY"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "ciphersprint.vercel.app"
+        }
+      ],
+      "destination": "https://ciphersprint.ghostofweb.com/:path*",
+      "permanent": true
     }
   ]
 }
