@@ -13,7 +13,20 @@
     <!-- IBM Plex Mono is the brand face; the others are optional test fonts (Settings). -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Fira+Code:wght@400;600&family=Roboto+Mono:wght@400;600&display=swap" />
     <meta name="description" content="CipherSprint: a typing test that decodes as you type. Race friends live, find your weak keys, and watch your replays." />
-    <title>CipherSprint</title>
+    <title>CipherSprint — Typing Test and Live Typing Races</title>
+    <link rel="canonical" href="https://ciphersprint.ghostofweb.com/" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "CipherSprint",
+        "url": "https://ciphersprint.ghostofweb.com/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "description": "Test your typing speed, race friends live and review your accuracy with replays and keyboard heatmaps.",
+        "author": {"@type":"Person","name":"Sahiljeet Singh Kalsi","url":"https://ghostofweb.com/"}
+      }
+    </script>
     <!-- Paint the saved theme's background before the app loads, so the page
          never flashes another colour on the way in. -->
     <style>:root{--bg:#17181b;--text:#e9e4d8}html,body{background:var(--bg);color:var(--text)}</style>
@@ -40,7 +53,13 @@
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
+    <div id="root">
+      <main>
+        <h1>CipherSprint</h1>
+        <p>Take a typing test and watch the text decode as you type. Race a friend live, check your speed and accuracy, and replay a run to see which keys slow you down.</p>
+        <p>Built by <a href="https://ghostofweb.com/">Sahiljeet Singh Kalsi</a>.</p>
+      </main>
+    </div>
     <script type="module" src="/src/index.tsx"></script>
   </body>
 </html>

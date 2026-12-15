@@ -27,11 +27,11 @@ function Footer({ hidden }: FooterProps) {
         </button>
       </div>
       <div className="footer-right">
-        <span className="footer-copy">© {new Date().getFullYear()} CipherSprint</span>
+        <span className="footer-copy">© {new Date().getFullYear()} CipherSprint by <a href="https://ghostofweb.com/">Sahiljeet</a></span>
         <a href="https://github.com/ghostofweb" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
           <GitHubIcon fill="currentColor" width={16} height={16} />
         </a>
-        <a href="https://linkedin.com/in/sahiljeet-singh-kalsi-085844244/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <a href="https://www.linkedin.com/in/sahiljeet-singh/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
           <LinkedInIcon fill="currentColor" width={16} height={16} />
         </a>
         <button type="button" className="theme-picker-trigger" onClick={openThemePicker}>

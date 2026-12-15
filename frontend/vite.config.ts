@@ -3,9 +3,8 @@ import react from '@vitejs/plugin-react';
 import svgr from 'vite-plugin-svgr';
 import { VitePWA } from 'vite-plugin-pwa';
 
-// Link previews (LinkedIn, X, Slack) need absolute image URLs. On Vercel the
-// production domain is known at build time; SITE_URL overrides it.
-const siteUrl = (process.env.SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : '')).replace(/\/$/, '');
+// Keep share previews on the public domain across deployment aliases.
+const siteUrl = 'https://ciphersprint.ghostofweb.com';
 const absoluteSocialImage = {
   name: 'absolute-social-image',
   transformIndexHtml(html: string) {

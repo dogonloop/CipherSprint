@@ -1,5 +1,7 @@
 # CipherSprint ⌨️⚡
 
+Built by [Sahiljeet Singh Kalsi](https://ghostofweb.com/).
+
 **Test Your Typing Speed with CipherSprint!**
 
 ## 🚀 Overview
