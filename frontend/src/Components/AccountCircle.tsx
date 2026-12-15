@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Menu, MenuItem, Divider } from '@mui/material';
-import { GoogleLogin, CredentialResponse } from '@react-oauth/google';
+import { GoogleLogin, GoogleOAuthProvider, CredentialResponse } from '@react-oauth/google';
 import { useNavigate } from 'react-router-dom';
 import { toast } from 'react-toastify';
 import { useAuth } from '../Context/AuthContext';
@@ -171,7 +171,9 @@ function AccountCircle({ hideChrome }: AccountCircleProps) {
                     </form>
                 ) : (
                     <>
-                        <div className="auth-google">
+                        {open && import.meta.env.VITE_GOOGLE_CLIENT_ID && (
+                          <GoogleOAuthProvider clientId={import.meta.env.VITE_GOOGLE_CLIENT_ID}>
+                          <div className="auth-google">
                             <GoogleLogin
                                 onSuccess={handleGoogleSuccess}
                                 onError={() => toast.error('Google sign-in failed')}
@@ -179,8 +181,10 @@ function AccountCircle({ hideChrome }: AccountCircleProps) {
                                 size="large"
                                 width="332"
                             />
-                        </div>
-                        <div className="auth-divider"><span>or</span></div>
+                          </div>
+                          <div className="auth-divider"><span>or</span></div>
+                          </GoogleOAuthProvider>
+                        )}
                         <Tabs<AuthTab>
                             label="Log in or sign up"
                             value={tab}

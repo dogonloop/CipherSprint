@@ -15,15 +15,20 @@ import { ThemeContextProvider } from './Context/ThemeContext';
 import { AuthContextProvider } from './Context/AuthContext';
 import { SettingsProvider } from './Context/SettingsContext';
 import { BrowserRouter } from 'react-router-dom';
-import { GoogleOAuthProvider } from '@react-oauth/google';
+import '@fontsource/ibm-plex-mono/latin-400.css';
+import '@fontsource/ibm-plex-mono/latin-500.css';
+import '@fontsource/ibm-plex-mono/latin-600.css';
+import '@fontsource/ibm-plex-mono/latin-700.css';
+import '@fontsource/ibm-plex-mono/latin-400-italic.css';
+import '@fontsource/jetbrains-mono/latin-400.css';
+import '@fontsource/jetbrains-mono/latin-600.css';
+import '@fontsource/fira-code/latin-400.css';
+import '@fontsource/fira-code/latin-600.css';
+import '@fontsource/roboto-mono/latin-400.css';
+import '@fontsource/roboto-mono/latin-600.css';
 
-const googleClientId = import.meta.env.VITE_GOOGLE_CLIENT_ID;
-
-// Wrapping unconditionally is harmless even with no client ID configured --
-// GoogleLogin just won't render/complete until one's set in .env.local.
 const root = ReactDOM.createRoot(document.getElementById('root') as HTMLElement);
 root.render(
-    <GoogleOAuthProvider clientId={googleClientId || ''}>
     <ThemeContextProvider>
     <AuthContextProvider>
     <SettingsProvider>
@@ -35,5 +40,4 @@ root.render(
     </SettingsProvider>
     </AuthContextProvider>
     </ThemeContextProvider>
-    </GoogleOAuthProvider>
 );
