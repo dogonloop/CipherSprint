@@ -84,18 +84,18 @@
         }
       ],
       "destination": "https://ciphersprint.ghostofweb.com/",
-      "permanent": true
+      "statusCode": 301
     },
     {
-      "source": "/:path*",
+      "source": "/:path((?!googledf16a0141db9d589[.]html$).+)",
       "has": [
         {
           "type": "host",
           "value": "ciphersprint.vercel.app"
         }
       ],
-      "destination": "https://ciphersprint.ghostofweb.com/:path*",
-      "permanent": true
+      "destination": "https://ciphersprint.ghostofweb.com/:path",
+      "statusCode": 301
     }
   ]
 }
