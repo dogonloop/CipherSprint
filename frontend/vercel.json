@@ -83,7 +83,7 @@
           "value": "ciphersprint.vercel.app"
         }
       ],
-      "destination": "https://ciphersprint.ghostofweb.com/",
+      "destination": "https://ciphersprint.dogonloop.com/",
       "statusCode": 301
     },
     {
@@ -94,7 +94,29 @@
           "value": "ciphersprint.vercel.app"
         }
       ],
-      "destination": "https://ciphersprint.ghostofweb.com/:path",
+      "destination": "https://ciphersprint.dogonloop.com/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ciphersprint.ghostofweb.com"
+        }
+      ],
+      "destination": "https://ciphersprint.dogonloop.com/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path((?!googledf16a0141db9d589[.]html$).+)",
+      "has": [
+        {
+          "type": "host",
+          "value": "ciphersprint.ghostofweb.com"
+        }
+      ],
+      "destination": "https://ciphersprint.dogonloop.com/:path",
       "statusCode": 301
     }
   ]

@@ -27,8 +27,8 @@ function Footer({ hidden }: FooterProps) {
         </button>
       </div>
       <div className="footer-right">
-        <span className="footer-copy">© {new Date().getFullYear()} CipherSprint by <a href="https://ghostofweb.com/">Sahiljeet</a></span>
-        <a href="https://github.com/ghostofweb" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <span className="footer-copy">© {new Date().getFullYear()} CipherSprint by <a href="https://dogonloop.com/">Sahiljeet</a></span>
+        <a href="https://github.com/dogonloop" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
           <GitHubIcon fill="currentColor" width={16} height={16} />
         </a>
         <a href="https://www.linkedin.com/in/sahiljeet-singh/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">

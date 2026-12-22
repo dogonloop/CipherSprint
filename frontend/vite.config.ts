@@ -4,7 +4,7 @@ import svgr from 'vite-plugin-svgr';
 import { VitePWA } from 'vite-plugin-pwa';
 
 // Keep share previews on the public domain across deployment aliases.
-const siteUrl = 'https://ciphersprint.ghostofweb.com';
+const siteUrl = 'https://ciphersprint.dogonloop.com';
 const absoluteSocialImage = {
   name: 'absolute-social-image',
   transformIndexHtml(html: string) {

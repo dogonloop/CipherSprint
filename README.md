@@ -1,6 +1,6 @@
 # CipherSprint ⌨️⚡
 
-Built by [Sahiljeet Singh Kalsi](https://ghostofweb.com/).
+Built by [Sahiljeet Singh Kalsi](https://dogonloop.com/).
 
 **Test Your Typing Speed with CipherSprint!**
 
@@ -131,7 +131,7 @@ node scripts/build-brand-assets.mjs
 ```
 
 ## 🌎 Live Website
-[Visit CipherSprint](https://ciphersprint.ghostofweb.com/)
+[Visit CipherSprint](https://ciphersprint.dogonloop.com/)
 
 ---
 
