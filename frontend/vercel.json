@@ -118,6 +118,28 @@
       ],
       "destination": "https://ciphersprint.dogonloop.com/:path",
       "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "cipher-sprint-frontend.vercel.app"
+        }
+      ],
+      "destination": "https://ciphersprint.dogonloop.com/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path((?!googledf16a0141db9d589[.]html$).+)",
+      "has": [
+        {
+          "type": "host",
+          "value": "cipher-sprint-frontend.vercel.app"
+        }
+      ],
+      "destination": "https://ciphersprint.dogonloop.com/:path",
+      "statusCode": 301
     }
   ]
 }
